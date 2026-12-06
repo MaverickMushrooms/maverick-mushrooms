@@ -423,9 +423,9 @@
       html += '<i class="goal-bit" style="left:' + cx + "px;top:" + cy +
         "px;--b-c:rgb(" + col + ");--b-dx:" + (Math.cos(ang) * dist).toFixed(0) + "px;--b-dy:" +
         (Math.sin(ang) * dist).toFixed(0) + "px;--b-t:" + (0.7 + Math.random() * 0.4).toFixed(2) +
-        "s;--b-rot:" + ((Math.random() * 2 - 1) * 360).toFixed(0) + "deg;--b-sw:" + (4 + Math.random() * 7).toFixed(1) +
-        "px;--b-fy:" + (120 + Math.random() * 90).toFixed(0) + "px;--b-f:" + (2.2 + Math.random() * 1).toFixed(2) +
-        "s;--b-s:" + (0.7 + Math.random() * 0.3).toFixed(2) + '"><i></i></i>';
+        "s;--b-rot:" + ((Math.random() * 2 - 1) * 360).toFixed(0) + "deg;--b-sw:" + ((Math.random() < 0.5 ? -1 : 1) * (8 + Math.random() * 12)).toFixed(1) +
+        "px;--b-sp:" + (0.7 + Math.random() * 0.6).toFixed(2) + "s;--b-fy:" + (120 + Math.random() * 90).toFixed(0) + "px;--b-f:" + (2.2 + Math.random() * 1).toFixed(2) +
+        "s;--b-s:" + (0.7 + Math.random() * 0.3).toFixed(2) + '"><i><i></i></i></i>';
     }
     var tx = Math.min(Math.max(cx + nx * 120, 90), vw - 90);
     var ty = Math.min(Math.max(cy + ny * 120, 110), vh - 60);
