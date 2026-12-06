@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Slime Shop · Maverick Mushrooms Studio</title>
+    <meta name="description" content="Slime Shop is a first-person shop sim built around a real-time soft-body slime simulation: mix, stretch, cut and package slime to fill the day's orders. A tech prototype in Godot 4.7." />
+    <link rel="canonical" href="https://maverick-mushrooms.com/games/slime-shop.html" />
+    <meta name="theme-color" content="#0a1311" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Maverick Mushrooms Studio" />
+    <meta property="og:title" content="Slime Shop · Maverick Mushrooms Studio" />
+    <meta property="og:description" content="A first-person shop sim built around real-time soft-body slime." />
+    <meta property="og:url" content="https://maverick-mushrooms.com/games/slime-shop.html" />
+    <meta property="og:image" content="https://maverick-mushrooms.com/assets/video/ss-hero.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon-32.png" />
+    <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&family=Fredoka:wght@500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/assets/css/site.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <canvas id="spores" aria-hidden="true"></canvas>
+
+    <header class="site-header">
+      <nav class="nav wrap" aria-label="Main">
+        <a class="brand" href="/" aria-label="Maverick Mushrooms Studio, home">
+          <img src="/assets/img/mark-sm.png" alt="" width="50" height="36" />
+          <span class="brand-name"><strong>Maverick Mushrooms</strong><span>Studio</span></span>
+        </a>
+        <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Menu"><span></span></button>
+        <ul class="nav-links" id="nav-links">
+          <li><a href="/#work">Work</a></li>
+          <li><a href="/#games">Games</a></li>
+          <li><a href="/maverick.html">About Maverick</a></li>
+          <li><a class="btn btn-primary btn-sm" href="/#contact">Get in touch</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="project-hero">
+        <div class="wrap">
+          <p class="crumbs"><a href="/">Home</a> / <a href="/#lab-title">Prototypes</a> / Slime Shop</p>
+          <div class="project-title reveal">
+            <div>
+              <p class="eyebrow">Prototype · Maverick Mushrooms Studio</p>
+              <h1>Slime Shop</h1>
+              <p class="lede">A first-person shop game built around a soft-body slime simulation. You make slime to order, mix things into it, test it, and package it for customers.</p>
+            </div>
+            <ul class="tags" aria-label="Status"><li class="tag tag-status">Tech prototype</li></ul>
+          </div>
+
+          <div class="screen reveal">
+            <video muted loop playsinline preload="none" poster="/assets/video/ss-hero.jpg" data-src="/assets/video/ss-hero.mp4"
+              aria-label="Blue powder stirred into clear slime: the worked-in patches turn opaque and spread"></video>
+          </div>
+
+          <dl class="facts reveal">
+            <div class="fact"><dt>Status</dt><dd>Tech prototype</dd></div>
+            <div class="fact"><dt>Genre</dt><dd>First-person shop sim</dd></div>
+            <div class="fact"><dt>Engine</dt><dd>Godot 4.7 · GDScript · Jolt</dd></div>
+            <div class="fact"><dt>Focus</dt><dd>Real-time soft-body slime</dd></div>
+          </dl>
+        </div>
+      </section>
+
+      <section>
+        <div class="wrap split">
+          <div class="prose reveal">
+            <p class="eyebrow">About the prototype</p>
+            <h2>The slime simulation</h2>
+            <p>The main thing I’m working on is the <strong>soft-body simulation</strong>. It has to run fast enough for a game while still being fun to poke at.</p>
+            <p>Each slime type has its own settings. Glossy slime sags and strings, butter slime holds its shape like dough, cloud slime tears, and clear slime spreads out flat. You can push it, pinch it, stretch it until it snaps, or press it through a sieve.</p>
+            <p>The shop side is simple so far: take an order, make slime that matches, package it and sell it before closing.</p>
+          </div>
+
+          <div class="reveal">
+            <p class="eyebrow">Built so far</p>
+            <ul class="feature-list">
+              <li><b>Slime presets</b><span>Glossy, clear, butter, cloud, fluffy and floam, each with its own stiffness, stickiness and sag.</span></li>
+              <li><b>Hands</b><span>Pinch, lift, fold and stretch with one or two hands.</span></li>
+              <li><b>Tools</b><span>Spatula, scoop, sieve, cutters, rolling pin, waffle stamp, whisk, extruder and squeeze bottle.</span></li>
+              <li><b>Mix-ins</b><span>Dyes, powders, glitter, foam beads and small toys that get stirred through the slime.</span></li>
+              <li><b>The shop</b><span>A domed workshop with testing tables and a day and night cycle.</span></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <div class="wrap">
+          <div class="section-head reveal">
+            <p class="eyebrow">Footage</p>
+            <h2>Clips from the prototype</h2>
+          </div>
+          <div class="gallery">
+            <figure class="reveal">
+              <div class="clip"><video muted loop playsinline preload="none" poster="/assets/video/ss-pinch.jpg" data-src="/assets/video/ss-pinch.mp4" aria-label="A pinch lifts cloud slime into an hourglass neck that parts in two"></video></div>
+              <figcaption><b>Pinching</b> cloud slime until it splits.</figcaption>
+            </figure>
+            <figure class="reveal">
+              <div class="clip"><video muted loop playsinline preload="none" poster="/assets/video/ss-stretch.jpg" data-src="/assets/video/ss-stretch.mp4" aria-label="Clear slime drawn out into a long rope until it snaps"></video></div>
+              <figcaption><b>Stretching</b> clear slime until it snaps.</figcaption>
+            </figure>
+            <figure class="reveal">
+              <div class="clip"><video muted loop playsinline preload="none" poster="/assets/video/ss-star.jpg" data-src="/assets/video/ss-star.mp4" aria-label="A star cutter presses into butter slime and lifts out a star"></video></div>
+              <figcaption><b>Cutting</b> a star out of butter slime.</figcaption>
+            </figure>
+            <figure class="wide reveal">
+              <div class="clip"><video muted loop playsinline preload="none" poster="/assets/video/ss-toys.jpg" data-src="/assets/video/ss-toys.mp4" aria-label="Marbles, keycaps and toy ducks stirred into glossy pink slime come up coated"></video></div>
+              <figcaption><b>Mix-ins</b> stirred into glossy slime.</figcaption>
+            </figure>
+            <figure class="wide reveal">
+              <div class="clip"><video muted loop playsinline preload="none" poster="/assets/video/ss-sieve.jpg" data-src="/assets/video/ss-sieve.mp4" aria-label="A sieve pressed onto firm slime pushes columns up through its holes"></video></div>
+              <figcaption><b>Sieve</b> pressed into firm slime.</figcaption>
+            </figure>
+            <figure class="wide reveal">
+              <div class="clip"><video muted loop playsinline preload="none" poster="/assets/video/ss-daycycle.jpg" data-src="/assets/video/ss-daycycle.mp4" aria-label="Time-lapse of the domed workshop turning from afternoon to night and back"></video></div>
+              <figcaption><b>Day and night</b> in the workshop.</figcaption>
+            </figure>
+            <figure class="wide reveal">
+              <div class="clip"><video muted loop playsinline preload="none" poster="/assets/video/ss-tour.jpg" data-src="/assets/video/ss-tour.mp4" aria-label="A walk through the shop into the domed workshop, then the rooms from above"></video></div>
+              <figcaption><b>The shop</b>, walking through the rooms.</figcaption>
+            </figure>
+          </div>
+          <p class="callout reveal" style="margin-top: 28px"><b>Note:</b> this is a tech prototype. The art is placeholder and there’s no release plan yet.</p>
+        </div>
+      </section>
+
+      <section>
+        <div class="wrap next-project reveal">
+          <a class="btn btn-ghost" href="/games/let-me-cook.html">← Let Me Cook!</a>
+          <a class="btn btn-primary" href="/work/powder-park.html">Next: Powder Park <span class="arrow" aria-hidden="true">→</span></a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap footer-grid">
+        <a class="brand" href="/" aria-label="Maverick Mushrooms Studio, home">
+          <img src="/assets/img/mark-sm.png" alt="" width="40" height="29" />
+          <span class="brand-name"><strong>Maverick Mushrooms</strong><span>Studio</span></span>
+        </a>
+        <ul class="footer-links">
+          <li><a href="/work/powder-park.html">Powder Park</a></li>
+          <li><a href="/games/fast-forward.html">Fast Forward</a></li>
+          <li><a href="/games/fathomless.html">Fathomless</a></li>
+          <li><a href="/maverick.html">About Maverick</a></li>
+          <li><a href="https://kingmav.itch.io/" rel="noopener" target="_blank">itch.io</a></li>
+        </ul>
+        <p>© <span id="year">2026</span> Maverick Mushrooms Studio · Woodinville, WA</p>
+      </div>
+    </footer>
+
+    <script src="/assets/js/site.js" defer></script>
+  </body>
+</html>

@@ -1,325 +1,299 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" class="no-js">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width,initial-scale=1" />
-    <title>Maverick Mushrooms · Woodinville, WA</title>
-    <meta
-      name="description"
-      content="Maverick Mushrooms is a gourmet mushroom farm in Woodinville, Washington, growing Lion’s Mane and Blue Oyster mushrooms."
-    />
-    <meta property="og:title" content="Maverick Mushrooms · Woodinville, WA" />
-    <meta property="og:description" content="Locally grown gourmet mushrooms in Woodinville, WA." />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Maverick Wilkinson · Gameplay Engineer · Maverick Mushrooms Studio</title>
+    <meta name="description" content="Portfolio of gameplay engineer Maverick Wilkinson, main gameplay engineer on Powder Park: Ski Resort Builder. Also Fast Forward, Fathomless and the games of Maverick Mushrooms Studio." />
+    <link rel="canonical" href="https://maverick-mushrooms.com/" />
+    <meta name="theme-color" content="#0a1311" />
     <meta property="og:type" content="website" />
-
-    <style>
-      :root {
-        --max: 1080px;
+    <meta property="og:site_name" content="Maverick Mushrooms Studio" />
+    <meta property="og:title" content="Maverick Mushrooms Studio" />
+    <meta property="og:description" content="Portfolio of gameplay engineer Maverick Wilkinson." />
+    <meta property="og:url" content="https://maverick-mushrooms.com/" />
+    <meta property="og:image" content="https://maverick-mushrooms.com/assets/img/og-home.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon-32.png" />
+    <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&family=Fredoka:wght@500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/assets/css/site.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "Maverick Mushrooms Studio",
+        "url": "https://maverick-mushrooms.com/",
+        "logo": "https://maverick-mushrooms.com/assets/img/icon-512.png",
+        "founder": { "@type": "Person", "name": "Maverick Wilkinson", "url": "https://maverick-mushrooms.com/maverick.html" },
+        "sameAs": ["https://kingmav.itch.io/"],
+        "address": { "@type": "PostalAddress", "addressLocality": "Woodinville", "addressRegion": "WA", "addressCountry": "US" }
       }
-      body {
-        margin: 0;
-        font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto,
-          Helvetica, Arial;
-        line-height: 1.5;
-        color: #111;
-        background: #fff;
-      }
-      a {
-        color: inherit;
-        overflow-wrap: anywhere;
-        word-break: break-word;
-      }
-      .wrap {
-        max-width: var(--max);
-        margin: 0 auto;
-        padding: 24px;
-      }
-
-      header {
-        display: flex;
-        justify-content: space-between;
-        align-items: center;
-        gap: 20px;
-        padding: 18px 0 34px;
-      }
-
-      .brand {
-        display: flex;
-        align-items: center;
-        gap: 16px;
-      }
-
-      .logo {
-        width: 72px;
-        height: 72px;
-        border-radius: 18px;
-        border: 1px solid #e3e3e3;
-        background: #fafafa;
-        overflow: hidden;
-        flex-shrink: 0;
-      }
-
-      .logo img {
-        width: 100%;
-        height: 100%;
-        object-fit: cover;
-        display: block;
-      }
-
-      .brand-text {
-        font-weight: 800;
-        font-size: 22px;
-        letter-spacing: 0.2px;
-      }
-
-      nav a {
-        margin-left: 16px;
-        text-decoration: none;
-        opacity: 0.85;
-        font-weight: 500;
-      }
-      nav a:hover {
-        opacity: 1;
-        text-decoration: underline;
-      }
-
-      .hero {
-        padding: 46px 0 30px;
-        display: grid;
-        grid-template-columns: 1.2fr 0.8fr;
-        gap: 32px;
-        align-items: start;
-      }
-
-      h1 {
-        margin: 0 0 12px;
-        font-size: clamp(30px, 3.2vw, 46px);
-        line-height: 1.1;
-      }
-
-      .sub {
-        font-size: 17px;
-        opacity: 0.9;
-        max-width: 65ch;
-      }
-
-      .pill {
-        display: inline-block;
-        font-size: 12px;
-        padding: 6px 10px;
-        border: 1px solid #e1e1e1;
-        border-radius: 999px;
-        background: #fff;
-        margin: 10px 8px 0 0;
-      }
-
-      .card {
-        border: 1px solid #e7e7e7;
-        border-radius: 18px;
-        padding: 20px;
-        background: #fafafa;
-      }
-
-      section {
-        padding: 36px 0;
-      }
-
-      h2 {
-        margin: 0 0 12px;
-        font-size: 22px;
-      }
-
-      .muted {
-        opacity: 0.85;
-      }
-
-      .note {
-        margin-top: 10px;
-        font-size: 13px;
-        opacity: 0.75;
-      }
-
-      .gallery {
-        display: grid;
-        grid-template-columns: repeat(3, 1fr);
-        gap: 14px;
-        margin-top: 16px;
-      }
-
-      .gallery img {
-        width: 100%;
-        aspect-ratio: 1 / 1;
-        object-fit: cover;
-        border-radius: 16px;
-        border: 1px solid #e7e7e7;
-        background: #f5f5f5;
-      }
-
-      .contact-grid {
-        display: grid;
-        gap: 12px;
-        margin-top: 10px;
-      }
-
-      .kv {
-        display: grid;
-        grid-template-columns: 110px 1fr;
-        gap: 10px;
-      }
-
-      footer {
-        padding: 30px 0 42px;
-        border-top: 1px solid #efefef;
-        margin-top: 30px;
-        font-size: 14px;
-        opacity: 0.8;
-      }
-
-      @media (max-width: 900px) {
-        .hero {
-          grid-template-columns: 1fr;
-        }
-        .gallery {
-          grid-template-columns: 1fr;
-        }
-        nav {
-          display: none;
-        }
-      }
-    </style>
-  </head>
-
-  <body>
-    <div class="wrap">
-      <header>
-        <div class="brand">
-          <div class="logo">
-            <img src="logo.png" alt="Maverick Mushrooms logo" />
-          </div>
-          <div class="brand-text">Maverick Mushrooms</div>
-        </div>
-        <nav>
-          <a href="#about">About</a>
-          <a href="#growing">Currently Growing</a>
-          <a href="#gallery">Gallery</a>
-          <a href="#contact">Contact</a>
-        </nav>
-      </header>
-
-      <main>
-        <div class="hero">
-          <div>
-            <h1>Fresh, locally grown gourmet mushrooms in Woodinville, WA.</h1>
-            <p class="sub">
-              Small-batch harvests grown for flavor, texture, and freshness.
-              Supplying home cooks, chefs, and specialty shops.
-            </p>
-
-            <div>
-              <span class="pill">Lion’s Mane</span>
-              <span class="pill">Blue Oyster</span>
-              <span class="pill">Woodinville, WA</span>
-            </div>
-          </div>
-
-          <div class="card">
-            <h2 style="margin-top:0">Farm info</h2>
-            <div class="muted">
-              <div><strong>Grower:</strong> Maverick Wilkinson</div>
-              <div><strong>Farm:</strong> Maverick Mushrooms</div>
-              <div><strong>Location:</strong> Woodinville, Washington</div>
-            </div>
-            <div class="note">
-              Availability varies throughout the week based on harvest timing.
-            </div>
-          </div>
-        </div>
-
-        <section id="about">
-          <h2>About</h2>
-          <p class="muted">
-            Maverick Mushrooms is a small gourmet mushroom farm focused on clean
-            cultivation and consistent quality. Mushrooms are harvested at peak
-            readiness to ensure flavor, texture, and shelf life.
-          </p>
-        </section>
-
-        <section id="growing">
-          <h2>Currently Growing</h2>
-          <div class="card">
-            <div class="muted">
-              <div><strong>Lion’s Mane</strong> — dense, meaty texture, excellent seared.</div>
-              <div style="margin-top:8px">
-                <strong>Blue Oyster</strong> — tender and aromatic, great for sautéing.
-              </div>
-            </div>
-            <div class="note">
-              Varieties rotate as new cultures are brought into production.
-            </div>
-          </div>
-        </section>
-
-        <section id="gallery">
-          <h2>Gallery</h2>
-          <div class="gallery">
-            <img src="photo1.jpg" alt="Freshly harvested mushrooms" />
-            <img src="photo2.jpg" alt="Mushroom grow room" />
-            <img src="photo3.jpg" alt="Lion’s Mane close-up" />
-          </div>
-          <div class="note">
-            Photos shown are from recent harvests and ongoing production.
-          </div>
-        </section>
-
-        <section id="contact">
-          <h2>Contact</h2>
-          <div class="card">
-            <div class="contact-grid">
-              <div class="kv">
-                <strong>Email</strong>
-                <div>
-                  <a href="mailto:MaverickMushrooms@gmail.com">
-                    MaverickMushrooms@gmail.com
-                  </a>
-                </div>
-              </div>
-
-              <div class="kv">
-                <strong>Phone</strong>
-                <div>
-                  <a href="tel:+14252695570">425-269-5570</a>
-                </div>
-              </div>
-
-              <div class="kv">
-                <strong>Instagram</strong>
-                <div>
-                  <a
-                    href="https://instagram.com/maverickmushrooms"
-                    target="_blank"
-                    rel="noreferrer"
-                  >
-                    @maverickmushrooms
-                  </a>
-                </div>
-              </div>
-            </div>
-
-            <div class="note">
-              Email is preferred for wholesale inquiries; phone or Instagram works well for quick questions.
-            </div>
-          </div>
-        </section>
-      </main>
-
-      <footer>
-        © <span id="y"></span> Maverick Mushrooms · Woodinville, WA
-      </footer>
-    </div>
-
-    <script>
-      document.getElementById("y").textContent = new Date().getFullYear();
     </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <canvas id="spores" aria-hidden="true"></canvas>
+
+    <header class="site-header">
+      <nav class="nav wrap" aria-label="Main">
+        <a class="brand" href="/" aria-label="Maverick Mushrooms Studio, home">
+          <img src="/assets/img/mark-sm.png" alt="" width="50" height="36" />
+          <span class="brand-name"><strong>Maverick Mushrooms</strong><span>Studio</span></span>
+        </a>
+        <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Menu"><span></span></button>
+        <ul class="nav-links" id="nav-links">
+          <li><a href="/#work">Work</a></li>
+          <li><a href="/#games">Games</a></li>
+          <li><a href="/maverick.html">About Maverick</a></li>
+          <li><a class="btn btn-primary btn-sm" href="/#contact">Get in touch</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main">
+      <!-- Hero -->
+      <section class="hero">
+        <div class="wrap hero-grid">
+          <div class="reveal">
+            <p class="eyebrow">Maverick Mushrooms Studio</p>
+            <h1>I’m Maverick, a <span class="glow-text">gameplay engineer.</span></h1>
+            <p class="lede">
+              I’m the main gameplay engineer on <a href="/work/powder-park.html">Powder Park</a>, a ski
+              resort builder from The Cat’s Eye Studio that came out on Steam in November 2026. I wrote
+              its snowboarding physics and its progression system. Before that I built internal tools at
+              Cat Daddy Games (2K), and in college I worked on Fast Forward, a parkour shooter we showed at PAX.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="/work/powder-park.html">Powder Park <span class="arrow" aria-hidden="true">→</span></a>
+              <a class="btn btn-ghost" href="/maverick.html">About me</a>
+            </div>
+          </div>
+
+          <div class="hero-visual reveal">
+            <img class="hero-mark" src="/assets/img/mark-sm.png" alt="" width="320" height="231" />
+            <a class="screen" href="/work/powder-park.html" aria-label="Powder Park">
+              <video muted loop playsinline preload="none" poster="/assets/video/pp-hero.jpg" data-src="/assets/video/pp-hero.mp4"
+                aria-label="Powder Park: a snowboarder starts a timed run and lands a series of spinning tricks"></video>
+              <span class="screen-caption"><b>Powder Park</b> out now on Steam</span>
+            </a>
+            <a class="screen small" href="/work/powder-park.html" aria-label="Powder Park resort village">
+              <img src="/assets/img/pp/village.jpg" alt="A Powder Park resort village full of guests" width="1280" height="720" />
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Professional work -->
+      <section id="work">
+        <div class="wrap">
+          <div class="section-head reveal">
+            <p class="eyebrow">Latest release</p>
+            <h2>Powder Park: Ski Resort Builder</h2>
+            <p class="lede">A cozy ski resort builder for PC, released by The Cat’s Eye Studio on November 10, 2026. You shape the mountain, build lifts, lodges and jumps, and then ride the runs yourself, alone or in online co-op.</p>
+          </div>
+
+          <div class="games">
+            <article class="game-card snow reveal">
+              <div class="game-media">
+                <video muted loop playsinline preload="none" poster="/assets/video/pp-build.jpg" data-src="/assets/video/pp-build.mp4"
+                  aria-label="Powder Park: a mountain resort from above, the build menu, a resort village at night and guests in town"></video>
+              </div>
+              <div class="game-body">
+                <h3>Main gameplay engineer</h3>
+                <p>I built the snowboarding physics, so riding works on whatever terrain the player has sculpted. I also built the progression system: guests leave likes, likes raise your park level, and each level unlocks new buildings. The team was about 12 people.</p>
+                <ul class="tags" aria-label="Details">
+                  <li class="tag tag-status">Out now on Steam</li>
+                  <li class="tag">Unreal Engine 5</li>
+                  <li class="tag">About 12-person team</li>
+                  <li class="tag">Positive Steam reviews</li>
+                </ul>
+                <div class="btn-row">
+                  <a class="btn btn-ghost" href="/work/powder-park.html">Project page <span class="arrow" aria-hidden="true">→</span></a>
+                  <a class="btn btn-ghost" href="https://store.steampowered.com/app/4966730/Powder_Park_Ski_Resort_Builder/" target="_blank" rel="noopener">Steam ↗</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="game-card reveal">
+              <div class="game-media work-art tools-art" aria-hidden="true">
+                <div class="ln"><span class="c"># nightly: review every Perforce commit</span></div>
+                <div class="ln"><span class="k">for</span> change <span class="k">in</span> perforce.submitted(<span class="s">"//main/..."</span>):</div>
+                <div class="ln">&nbsp;&nbsp;report = llm.review(change.diff)</div>
+                <div class="ln">&nbsp;&nbsp;<span class="k">if</span> report.bugs: email(<span class="s">"html_report"</span>, report)</div>
+                <div class="ln"><span class="c"># also: build notes, docs, inheritance graphs</span></div>
+              </div>
+              <div class="game-body">
+                <h3>Engine tools at Cat Daddy Games (2K)</h3>
+                <p>From 2024 to 2025 I wrote Python tools and editor extensions for 2K’s in-house C++ and C# engines. Three of them used LLMs: one reviewed Perforce submits for bugs, one wrote build notes from changelists, and one kept the internal docs up to date.</p>
+                <ul class="tags" aria-label="Details">
+                  <li class="tag">Python</li>
+                  <li class="tag">Perforce</li>
+                  <li class="tag">Internal tools</li>
+                </ul>
+                <div><a class="btn btn-ghost" href="/maverick.html#experience">Experience <span class="arrow" aria-hidden="true">→</span></a></div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Featured games -->
+      <section id="games">
+        <div class="wrap">
+          <div class="section-head reveal">
+            <p class="eyebrow">College projects</p>
+            <h2>Fast Forward and Fathomless</h2>
+            <p class="lede">Two team games from my time at Lake Washington Institute of Technology. Both are free on itch.io.</p>
+          </div>
+
+          <div class="games">
+            <article class="game-card reveal">
+              <div class="game-media cover-art">
+                <img src="/assets/img/games/ff-cover.jpg" alt="Fast Forward key art: neon vaporwave logo over a wireframe grid" width="1280" height="720" loading="lazy" />
+              </div>
+              <div class="game-body">
+                <h3>Fast Forward</h3>
+                <p>A movement shooter with wall-running, sliding, a dash and a grappling hook, where every level is timed. It was our capstone project, made by a team of 13. We showed it at PAX, and people were playing it at our table all day.</p>
+                <ul class="tags" aria-label="Details">
+                  <li class="tag tag-status">Shown at PAX</li>
+                  <li class="tag">Parkour shooter</li>
+                  <li class="tag">Unity</li>
+                  <li class="tag">13-person team</li>
+                </ul>
+                <div><a class="btn btn-ghost" href="/games/fast-forward.html">Project page <span class="arrow" aria-hidden="true">→</span></a></div>
+              </div>
+            </article>
+
+            <article class="game-card reveal">
+              <div class="game-media">
+                <img src="/assets/img/games/fathomless-cover.jpg" alt="Fathomless key art: a pale deep-sea creature lunging out of the dark" width="1166" height="918" loading="lazy" />
+              </div>
+              <div class="game-body">
+                <h3>Fathomless</h3>
+                <p>A first-person horror game set in a submarine. You pilot it down into an ocean trench, move between stations, and use the turret when something gets close. Five of us made it, and it has over 2,000 downloads on itch.io.</p>
+                <ul class="tags" aria-label="Details">
+                  <li class="tag tag-status">Released</li>
+                  <li class="tag">Horror</li>
+                  <li class="tag">Unity</li>
+                  <li class="tag">★ 4.0 on itch.io</li>
+                </ul>
+                <div><a class="btn btn-ghost" href="/games/fathomless.html">Project page <span class="arrow" aria-hidden="true">→</span></a></div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Archive -->
+      <section id="archive">
+        <div class="wrap">
+          <div class="section-head reveal">
+            <p class="eyebrow">itch.io</p>
+            <h2>Older games</h2>
+            <p class="lede">Game jam entries and class projects. These all link to itch.io.</p>
+          </div>
+          <div class="archive-grid">
+            <a class="mini-card reveal" href="https://kingmav.itch.io/cypher" target="_blank" rel="noopener">
+              <div class="thumb"><img src="/assets/img/games/cypher-cover.jpg" alt="Project Cypher cover" loading="lazy" width="630" height="500" /></div>
+              <div class="mini-body"><span class="genre">FPS · Unity</span><h3>Project Cypher</h3><p>A sci-fi shooter with 15 levels, keycards and secrets.</p><span class="ext">itch.io ↗</span></div>
+            </a>
+            <a class="mini-card reveal" href="https://kingmav.itch.io/starchild" target="_blank" rel="noopener">
+              <div class="thumb"><img src="/assets/img/games/starchild-cover.jpg" alt="Star Child cover" loading="lazy" width="1280" height="1280" /></div>
+              <div class="mini-body"><span class="genre">Platformer</span><h3>Star Child</h3><p>A platformer on an abandoned space station overrun by alien plants.</p><span class="ext">itch.io ↗</span></div>
+            </a>
+            <a class="mini-card reveal" href="https://kingmav.itch.io/labbreak-foddyball-remastered" target="_blank" rel="noopener">
+              <div class="thumb"><img src="/assets/img/games/labbreak-cover.jpg" alt="LabBreak! cover" loading="lazy" width="668" height="574" /></div>
+              <div class="mini-body"><span class="genre">Physics platformer · Unity</span><h3>LabBreak!</h3><p>You steer a spinning device out of a lab using centrifugal force and gravity wells.</p><span class="ext">itch.io ↗</span></div>
+            </a>
+            <a class="mini-card reveal" href="https://kingmav.itch.io/chugga" target="_blank" rel="noopener">
+              <div class="thumb"><img src="/assets/img/games/chugga-cover.jpg" alt="Chugga cover" loading="lazy" width="1280" height="720" /></div>
+              <div class="mini-body"><span class="genre">Local multiplayer</span><h3>Chugga</h3><p>Two players each build a train and try to wreck the other one’s.</p><span class="ext">itch.io ↗</span></div>
+            </a>
+            <a class="mini-card reveal" href="https://kingmav.itch.io/color-cocktail" target="_blank" rel="noopener">
+              <div class="thumb"><img src="/assets/img/games/colorcocktail-cover.jpg" alt="Color Cocktail cover" loading="lazy" width="1194" height="1058" /></div>
+              <div class="mini-body"><span class="genre">Arcade</span><h3>Color Cocktail!</h3><p>Mix drinks to match the colour each customer asks for.</p><span class="ext">itch.io ↗</span></div>
+            </a>
+            <a class="mini-card reveal" href="https://kingmav.itch.io/clean-freak" target="_blank" rel="noopener">
+              <div class="thumb"><img src="/assets/img/games/cleanfreak-cover.jpg" alt="Clean Freak cover" loading="lazy" width="1280" height="720" /></div>
+              <div class="mini-body"><span class="genre">Horror · game jam</span><h3>Clean Freak</h3><p>A short horror game about a house-cleaning job that pays a little too well.</p><span class="ext">itch.io ↗</span></div>
+            </a>
+          </div>
+          <p class="archive-note reveal">These were all made before AI coding tools were around, so the code in them was written by hand.</p>
+        </div>
+      </section>
+
+      <!-- Prototypes -->
+      <section class="lab" aria-labelledby="lab-title">
+        <div class="wrap">
+          <div class="lab-box reveal">
+            <div class="lab-head">
+              <h2 id="lab-title">Prototypes</h2>
+              <p>Two early Godot projects I’m working on for the studio. The art is all placeholder for now.</p>
+            </div>
+            <div class="lab-grid">
+              <a class="lab-card" href="/games/let-me-cook.html">
+                <img src="/assets/video/lmc-hero.jpg" alt="" loading="lazy" width="1280" height="720" />
+                <span><b>Let Me Cook!</b><span>A kitchen game where the food you cook turns into towers that defend the kitchen.</span></span>
+              </a>
+              <a class="lab-card" href="/games/slime-shop.html">
+                <img src="/assets/video/ss-toys.jpg" alt="" loading="lazy" width="960" height="540" />
+                <span><b>Slime Shop</b><span>A shop game built around a soft-body slime simulation.</span></span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- About the studio -->
+      <section id="about">
+        <div class="wrap about-grid">
+          <div class="about-mark reveal"><img src="/assets/img/mark.png" alt="The Maverick Mushrooms oyster mushroom logo" width="640" height="463" /></div>
+          <div class="reveal">
+            <p class="eyebrow">The studio</p>
+            <h2>About Maverick Mushrooms</h2>
+            <p class="lede">Maverick Mushrooms Studio is the name I put my own games under, separate from my day job. Right now that’s the two prototypes above. This site is also my portfolio, so you’ll find my professional work and college projects here too.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact -->
+      <section id="contact">
+        <div class="wrap">
+          <div class="cta reveal">
+            <p class="eyebrow">Contact</p>
+            <h2>Get in touch</h2>
+            <p class="lede">I’m open to gameplay engineering and game design roles. Email is the best way to reach me.</p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="mailto:maverickwilkinson@gmail.com">Email me <span class="arrow" aria-hidden="true">→</span></a>
+              <a class="btn btn-ghost" href="https://www.linkedin.com/in/maverick-wilkinson-4105251b8/" rel="noopener" target="_blank">LinkedIn</a>
+              <a class="btn btn-ghost" href="https://kingmav.itch.io/" rel="noopener" target="_blank">itch.io</a>
+              <a class="btn btn-ghost" href="/maverick.html#resume">Résumé</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap footer-grid">
+        <a class="brand" href="/" aria-label="Maverick Mushrooms Studio, home">
+          <img src="/assets/img/mark-sm.png" alt="" width="40" height="29" />
+          <span class="brand-name"><strong>Maverick Mushrooms</strong><span>Studio</span></span>
+        </a>
+        <ul class="footer-links">
+          <li><a href="/work/powder-park.html">Powder Park</a></li>
+          <li><a href="/games/fast-forward.html">Fast Forward</a></li>
+          <li><a href="/games/fathomless.html">Fathomless</a></li>
+          <li><a href="/maverick.html">About Maverick</a></li>
+          <li><a href="https://kingmav.itch.io/" rel="noopener" target="_blank">itch.io</a></li>
+        </ul>
+        <p>© <span id="year">2026</span> Maverick Mushrooms Studio · Woodinville, WA</p>
+      </div>
+    </footer>
+
+    <script src="/assets/js/site.js" defer></script>
   </body>
 </html>
-

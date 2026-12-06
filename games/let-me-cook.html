@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Let Me Cook! · Maverick Mushrooms Studio</title>
+    <meta name="description" content="Let Me Cook! is a fast-paced top-down kitchen sim where cooking is your defense: turn popcorn and caramel into food towers to hold off waves of hungry blobs. In development in Godot 4.7." />
+    <link rel="canonical" href="https://maverick-mushrooms.com/games/let-me-cook.html" />
+    <meta name="theme-color" content="#0a1311" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Maverick Mushrooms Studio" />
+    <meta property="og:title" content="Let Me Cook! · Maverick Mushrooms Studio" />
+    <meta property="og:description" content="A fast-paced kitchen sim where cooking is your defense. In development." />
+    <meta property="og:url" content="https://maverick-mushrooms.com/games/let-me-cook.html" />
+    <meta property="og:image" content="https://maverick-mushrooms.com/assets/video/lmc-hero.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon-32.png" />
+    <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&family=Fredoka:wght@500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/assets/css/site.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <canvas id="spores" aria-hidden="true"></canvas>
+
+    <header class="site-header">
+      <nav class="nav wrap" aria-label="Main">
+        <a class="brand" href="/" aria-label="Maverick Mushrooms Studio, home">
+          <img src="/assets/img/mark-sm.png" alt="" width="50" height="36" />
+          <span class="brand-name"><strong>Maverick Mushrooms</strong><span>Studio</span></span>
+        </a>
+        <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Menu"><span></span></button>
+        <ul class="nav-links" id="nav-links">
+          <li><a href="/#work">Work</a></li>
+          <li><a href="/#games">Games</a></li>
+          <li><a href="/maverick.html">About Maverick</a></li>
+          <li><a class="btn btn-primary btn-sm" href="/#contact">Get in touch</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="project-hero">
+        <div class="wrap">
+          <p class="crumbs"><a href="/">Home</a> / <a href="/#lab-title">Prototypes</a> / Let Me Cook!</p>
+          <div class="project-title reveal">
+            <div>
+              <p class="eyebrow">Prototype · Maverick Mushrooms Studio</p>
+              <h1>Let Me Cook!</h1>
+              <p class="lede">A top-down kitchen game with tower defense mixed in. You play as Hazel, cook popcorn and caramel, and place the food as towers to stop waves of blobs from reaching the pot.</p>
+            </div>
+            <ul class="tags" aria-label="Status"><li class="tag tag-status">In development</li></ul>
+          </div>
+
+          <div class="screen reveal">
+            <video muted loop playsinline preload="none" poster="/assets/video/lmc-hero.jpg" data-src="/assets/video/lmc-hero.mp4"
+              aria-label="Blobs walk past a caramel corn tower, slow down in a glowing amber ring, and a popcorn tower pops them"></video>
+          </div>
+
+          <dl class="facts reveal">
+            <div class="fact"><dt>Status</dt><dd>In development</dd></div>
+            <div class="fact"><dt>Genre</dt><dd>Kitchen sim × tower defense</dd></div>
+            <div class="fact"><dt>Engine</dt><dd>Godot 4.7 · GDScript · Jolt</dd></div>
+            <div class="fact"><dt>Platform</dt><dd>PC (Steam first)</dd></div>
+          </dl>
+        </div>
+      </section>
+
+      <section>
+        <div class="wrap split">
+          <div class="prose reveal">
+            <p class="eyebrow">How it plays</p>
+            <h2>Cooking as tower defense</h2>
+            <p>Blobs come out of burrows and walk toward your pot. To stop them you cook: fetch corn and butter, stir the pot, scoop out the popcorn and put it down as a tower that shoots kernels at blobs going past.</p>
+            <p>Other recipes do other things. Caramel leaves puddles that slow blobs down, and a popcorn tower cooked again with sugar becomes caramel corn. During a wave you’re splitting your time between cooking and covering the lanes.</p>
+            <p>I’m aiming for a cartoony look that stays easy to read when the screen is full.</p>
+          </div>
+
+          <div class="reveal">
+            <p class="eyebrow">Built so far</p>
+            <ul class="feature-list">
+              <li><b>Cooking</b><span>Fetch ingredients, stir, scoop, and place the result as a tower.</span></li>
+              <li><b>Towers</b><span>Targeting options, caramel slow zones, and towers you can pick up and cook again to upgrade.</span></li>
+              <li><b>Enemy AI</b><span>Blobs path around counters, break weak walls, squeeze through gaps and jump into the pot.</span></li>
+              <li><b>Level and wave editor</b><span>Paint a kitchen, place stations and spawns, set up waves, and play it right away.</span></li>
+              <li><b>Camera and UI</b><span>A follow camera that can zoom out, markers for off-screen enemies, and a radial inventory.</span></li>
+              <li><b>Tooling</b><span>Typed GDScript, automated import, lint and test checks, and scripted scenes for recording footage.</span></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <div class="wrap">
+          <div class="section-head reveal">
+            <p class="eyebrow">Footage</p>
+            <h2>Clips from the prototype</h2>
+          </div>
+          <div class="gallery">
+            <figure class="wide reveal">
+              <div class="clip"><video muted loop playsinline preload="none" poster="/assets/video/lmc-deploy.jpg" data-src="/assets/video/lmc-deploy.mp4" aria-label="Hazel slams popcorn down and a tower springs up and starts firing"></video></div>
+              <figcaption><b>Placing a tower.</b> Popcorn goes down and starts firing.</figcaption>
+            </figure>
+            <figure class="wide reveal">
+              <div class="clip"><video muted loop playsinline preload="none" poster="/assets/video/lmc-ladle.jpg" data-src="/assets/video/lmc-ladle.mp4" aria-label="Hazel fights blobs with ladle slams until they burst"></video></div>
+              <figcaption><b>Ladle.</b> You can also hit blobs yourself.</figcaption>
+            </figure>
+            <figure class="full reveal">
+              <div class="clip"><video muted loop playsinline preload="none" poster="/assets/video/lmc-defend.jpg" data-src="/assets/video/lmc-defend.mp4" aria-label="A full level: a wave is announced and blobs walk the lanes into tower fire around the kitchen"></video></div>
+              <figcaption><b>Gloomwood Crossing</b>, the first full level. It has three burrows and a walled kitchen.</figcaption>
+            </figure>
+            <figure class="reveal">
+              <div class="clip"><video muted loop playsinline preload="none" poster="/assets/video/lmc-caramel.jpg" data-src="/assets/video/lmc-caramel.mp4" aria-label="A caramel puddle slows blobs before a popcorn tower pops them"></video></div>
+              <figcaption><b>Caramel</b> slows blobs down.</figcaption>
+            </figure>
+            <figure class="reveal">
+              <div class="clip"><video muted loop playsinline preload="none" poster="/assets/video/lmc-builder.jpg" data-src="/assets/video/lmc-builder.mp4" aria-label="A kitchen map built stroke by stroke in the in-game builder"></video></div>
+              <figcaption><b>Level editor</b>, built into the game.</figcaption>
+            </figure>
+            <figure class="reveal">
+              <div class="clip"><video muted loop playsinline preload="none" poster="/assets/video/lmc-win.jpg" data-src="/assets/video/lmc-win.mp4" aria-label="Confetti bursts over the pot after the last blob is popped"></video></div>
+              <figcaption><b>Winning</b> a level.</figcaption>
+            </figure>
+          </div>
+          <p class="callout reveal" style="margin-top: 28px"><b>Note:</b> all the art here is placeholder. I haven’t settled on a final look yet.</p>
+        </div>
+      </section>
+
+      <section>
+        <div class="wrap next-project reveal">
+          <a class="btn btn-ghost" href="/">← Home</a>
+          <a class="btn btn-primary" href="/games/slime-shop.html">Next: Slime Shop <span class="arrow" aria-hidden="true">→</span></a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap footer-grid">
+        <a class="brand" href="/" aria-label="Maverick Mushrooms Studio, home">
+          <img src="/assets/img/mark-sm.png" alt="" width="40" height="29" />
+          <span class="brand-name"><strong>Maverick Mushrooms</strong><span>Studio</span></span>
+        </a>
+        <ul class="footer-links">
+          <li><a href="/work/powder-park.html">Powder Park</a></li>
+          <li><a href="/games/fast-forward.html">Fast Forward</a></li>
+          <li><a href="/games/fathomless.html">Fathomless</a></li>
+          <li><a href="/maverick.html">About Maverick</a></li>
+          <li><a href="https://kingmav.itch.io/" rel="noopener" target="_blank">itch.io</a></li>
+        </ul>
+        <p>© <span id="year">2026</span> Maverick Mushrooms Studio · Woodinville, WA</p>
+      </div>
+    </footer>
+
+    <script src="/assets/js/site.js" defer></script>
+  </body>
+</html>
