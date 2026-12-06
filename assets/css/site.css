@@ -658,17 +658,34 @@ main.goal-shake { animation: goal-shake 0.42s cubic-bezier(0.36, 0.07, 0.19, 0.9
   60% { transform: translate(calc(var(--shake) * 0.5), calc(var(--shake) * 0.3)); }
   80% { transform: translate(calc(var(--shake) * -0.2), 0); }
 }
+/* Confetti: tiny mushrooms. The outer element bursts out from the goal and
+   slows down; the inner one drifts down with a little flutter and fades. */
 .goal-bit {
-  position: absolute; width: 8px; height: 8px; margin: -4px 0 0 -4px; border-radius: 50%;
-  background: var(--b-c); box-shadow: 0 0 10px var(--b-c);
-  animation: goal-bit var(--b-t, 1.2s) cubic-bezier(0.12, 0.75, 0.3, 1) forwards;
+  position: absolute; width: 0; height: 0;
+  animation: goal-burst var(--b-t, 0.9s) cubic-bezier(0.12, 0.75, 0.3, 1) forwards;
 }
-.goal-bit.sq { width: 7px; height: 12px; border-radius: 2px; }
-@keyframes goal-bit {
-  0%   { transform: translate(0, 0) rotate(0deg) scale(1.3); opacity: 1; }
-  55%  { transform: translate(var(--b-dx), var(--b-dy)) rotate(calc(var(--b-rot) * 0.6)) scale(1); opacity: 1; }
-  100% { transform: translate(var(--b-dx), calc(var(--b-dy) + 70px)) rotate(var(--b-rot)) scale(0.6); opacity: 0; }
+.goal-bit i {
+  position: absolute; left: -4.5px; top: -4.5px; width: 9px; height: 9px; transform-origin: 50% 60%;
+  animation: goal-fall var(--b-f, 2.6s) linear forwards, goal-fade var(--b-f, 2.6s) linear forwards;
 }
+.goal-bit i::before { /* cap */
+  content: ""; position: absolute; left: 0; top: 0; width: 9px; height: 5px;
+  border-radius: 5px 5px 1.5px 1.5px; background: var(--b-c); box-shadow: 0 0 8px var(--b-c);
+}
+.goal-bit i::after { /* stem */
+  content: ""; position: absolute; left: 3px; top: 4.5px; width: 3px; height: 4px;
+  border-radius: 0 0 1.5px 1.5px; background: #eef4ef;
+}
+@keyframes goal-burst { from { transform: translate(0, 0); } to { transform: translate(var(--b-dx), var(--b-dy)); } }
+@keyframes goal-fall {
+  0%   { transform: translate(0, 0) rotate(0deg) scale(calc(var(--b-s) * 1.3)); }
+  15%  { transform: translate(calc(var(--b-sw) * 0.6), calc(var(--b-fy) * 0.05)) rotate(calc(var(--b-rot) * 0.2)) scale(var(--b-s)); }
+  35%  { transform: translate(calc(var(--b-sw) * -1), calc(var(--b-fy) * 0.2)) rotate(calc(var(--b-rot) * 0.4)) scale(var(--b-s)); }
+  55%  { transform: translate(var(--b-sw), calc(var(--b-fy) * 0.4)) rotate(calc(var(--b-rot) * 0.6)) scale(var(--b-s)); }
+  75%  { transform: translate(calc(var(--b-sw) * -1), calc(var(--b-fy) * 0.64)) rotate(calc(var(--b-rot) * 0.8)) scale(var(--b-s)); }
+  100% { transform: translate(calc(var(--b-sw) * 0.5), var(--b-fy)) rotate(var(--b-rot)) scale(calc(var(--b-s) * 0.85)); }
+}
+@keyframes goal-fade { 0%, 60% { opacity: 1; } 100% { opacity: 0; } }
 .goal-pop {
   position: absolute; transform: translate(-50%, -50%); text-align: center; line-height: 1; white-space: nowrap;
   font-family: var(--font-display); font-size: 28px; font-weight: 700; color: #fff;
