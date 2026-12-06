@@ -1,4 +1,4 @@
-/* Maverick Mushrooms Studio — small site behaviours. No dependencies. */
+/* Maverick Mushrooms Studio: small site behaviors. No dependencies. */
 (function () {
   "use strict";
   var root = document.documentElement;
@@ -176,7 +176,7 @@
     }
 
     // Box select: two or more separate spores in the box (single or already fused)
-    // are pulled to its centre and fused into one.
+    // are pulled to its center and fused into one.
     function fuse(job) {
       var alive = job.m.filter(function (t) { t.gathering = false; return spores.indexOf(t) > -1; });
       if (!alive.length) return;
