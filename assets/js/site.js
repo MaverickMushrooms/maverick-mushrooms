@@ -641,8 +641,8 @@
         if (quiet > 0) { dragHintLater(quiet + 500); return; }
         if (document.hidden || start) { dragHintLater(3000); return; }
         var R = game.findCluster(isOpen);
-        if (!R) { dragHintLater(3000); return; }
-        playDragHint(R, function () { dragHintLater(16000 + Math.random() * 8000); });
+        if (!R) { dragHintLater(1500); return; }
+        playDragHint(R, function () { dragHintLater(5000 + Math.random() * 1500); }); // a new one starts about every 7 s
       }, ms);
     }
     function playDragHint(R, done) {
