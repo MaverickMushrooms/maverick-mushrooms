@@ -206,7 +206,7 @@ section { padding: clamp(56px, 7vw, 96px) 0; }
 .hero-actions { display: flex; flex-wrap: wrap; gap: 14px; }
 
 .screen {
-  position: relative; border-radius: var(--radius); overflow: hidden;
+  display: block; position: relative; border-radius: var(--radius); overflow: hidden;
   background: var(--card); box-shadow: var(--glow-shadow), var(--shadow);
   aspect-ratio: 16 / 9;
 }
